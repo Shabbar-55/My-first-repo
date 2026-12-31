@@ -1,2 +1,3 @@
 # My-first-repo
 This is my first repository
+i am trying to do my first project in practice.
